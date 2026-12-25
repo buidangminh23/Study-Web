@@ -14,3 +14,7 @@
 - The shared local run command is `python run.py`, with default port `8036`.
 
 ## Imported Claude Cowork project instructions
+
+## Project principles
+
+Read these before planning or changing anything: [docs/PRODUCT.md](docs/PRODUCT.md), [docs/DESIGN.md](docs/DESIGN.md), [docs/SECURITY.md](docs/SECURITY.md).
