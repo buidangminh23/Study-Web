@@ -1,0 +1,11 @@
+[importlinter]
+root_package = app
+
+[importlinter:contract:layers]
+name = Application layers
+type = layers
+layers =
+    app.main
+    app.seed | app.translation | app.security
+    app.models
+    app.database
